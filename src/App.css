@@ -1,0 +1,56 @@
+/* Full-screen dark background and centered layout */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 340px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.card h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+  color: #f8fafc;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #38bdf8;
+  margin: 0 0 12px 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tag {
+  background-color: #334155;
+  color: #e2e8f0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+/* Highlight only the first tag from {{#if @first}} */
+.first-tag {
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: bold;
+}
